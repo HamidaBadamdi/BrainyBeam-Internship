@@ -1,0 +1,82 @@
+During this week, I mainly worked on setting up the mobile application structure, creating the common helper files, preparing the shared API integration, and checking the basic Flutter application.
+
+
+First, I created the Flutter mobile application structure.
+
+Inside the mobile project, I created two main folders under the lib directory:
+
+- core
+- features
+
+The core folder contains common functionality that can be reused throughout the application.
+
+Inside core, I created separate folders for:
+
+- Network
+- Authentication
+- Configuration
+- Routing
+- Storage
+
+I also created the required helper files:
+
+- api_client.dart - Creates the Dio HTTP client for API communication.
+- auth_service.dart -	Handles the authentication session API request.
+- app_config.dart - Fetches public application configuration.
+- app_router.dart -	Defines the application's initial route.
+- secure_storage_service.dart - 	Saves, retrieves and deletes authentication tokens securely.
+
+
+Next, I worked on preparing the shared authentication and configuration API integration.
+
+For API communication, I used the Dio package.
+
+I prepared the two API endpoints mentioned in the task:
+
+1. POST /api/app/auth/session
+2. GET /api/app/config
+
+The authentication service sends a POST request with request data to create an authentication session.
+
+The app configuration service sends a GET request to retrieve public application configuration.
+
+I also created a secure storage helper using the flutter_secure_storage package. It provides methods to save, retrieve and delete the authentication token.
+
+At this stage, the API integration structure is prepared, but actual integration testing is pending because the Firebase development configuration, backend URL, and API request and response contracts have not yet been provided.
+
+I have kept placeholders instead of creating fake credentials or assuming the API response format.
+
+
+I also created a .env file inside the mobile project to keep the backend URL as a placeholder configuration.
+
+Currently, it contains example.com because the actual backend URL has not been shared yet.
+
+I updated the .gitignore file to exclude the .env file from Git tracking.
+
+I verified this using the git check-ignore command, and Git successfully recognized mobile/.env as an ignored file.
+
+This helps prevent environment-specific configuration and secrets from being accidentally committed.
+
+For the App Admin task, I created the required backend directory structure:
+
+backend/apps/app_admin/
+
+I also verified the mobile API directory:
+
+backend/apps/mobile_api/
+
+Both directories are present in the project.
+
+The exact Section 20 structure still needs to be cross-checked against the original DOCX if it has not yet been provided.
+
+After preparing the mobile project, I performed basic verification.
+
+First, I ran flutter pub get to install the required dependencies.
+
+Then I ran flutter analyze. It reported two informational deprecation notices related to the Material import, but no compilation errors were reported.
+
+I also ran flutter test, and all test cases passed.
+
+Finally, I ran the starter application in Chrome and confirmed that the welcome screen was displayed successfully.
+
+Android device testing and actual API integration testing are still pending.

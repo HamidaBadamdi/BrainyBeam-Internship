@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "870801334820",
+    "project_id": "compscitrail",
+    "storage_bucket": "compscitrail.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:870801334820:android:5e971e0826cef31d4faeb1",
+        "android_client_info": {
+          "package_name": "com.hamida.compscitrail"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMXJd64FrNUXvZIh2Xw1f3S0TE_POtWL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

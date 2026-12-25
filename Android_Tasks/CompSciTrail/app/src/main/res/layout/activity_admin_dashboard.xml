@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F8FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Admin Dashboard"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#243B64"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Manage CompSciTrail users and accounts."
+            android:textSize="14sp"
+            android:textColor="#77839A"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="User Management"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#243B64"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnViewUsers"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="View All Users"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btnSearchUsers"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Search Users"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnManageAccounts"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Manage Account Status"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recent Users"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#243B64"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/txtEmptyUsers"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:text="No users available."
+            android:textSize="14sp"
+            android:textColor="#77839A"
+            android:gravity="center"
+            android:background="#EDEFF5"/>
+
+        <Button
+            android:id="@+id/btnAdminLogout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Logout"
+            android:textAllCaps="false"
+            android:layout_marginTop="28dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
